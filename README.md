@@ -1,19 +1,97 @@
+# UserList IFRN
+
+Uma aplicação web desenvolvida com React para testa o consumo de uma API e exibir as informações em cards responsivos.
+
 # Foto da aplicação funcionando
-<img width="1917" height="1078" alt="Captura de tela 2026-08-25 233424" src="https://github.com/user-attachments/assets/1d0b7d86-993e-4fec-a7e9-b5c05b6b429c" />
 
-# React + Vite
+<p align="center"> <img width="1917" height="1078" alt="Captura de tela 2026-08-25 233424" src="https://github.com/user-attachments/assets/1d0b7d86-993e-4fec-a7e9-b5c05b6b429c" /> </p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Sobre o projeto
 
-Currently, two official plugins are available:
+O UserList IFRN busca dados de usuários através da API DummyJSON e apresenta as informações de forma organizada em cards.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Cada card exibe:
 
-## React Compiler
+- Nome do usuário
+- Idade
+- Gênero
+- E-mail
+- Telefone
+- Empresa
+- Cargo
+- Cidade e estado
+- Foto do usuário
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A quantidade de cards por linha se adapta automaticamente à largura da tela.
 
-## Expanding the ESLint configuration
+# Tecnologias
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
+- DummyJSON API
+
+# API
+
+Os dados dos usuários são obtidos através da:
+
+DummyJSON
+
+https://dummyjson.com/users
+
+# Como executar
+
+Clone o repositório:
+```bash
+  git clone https://github.com/MuriloAlvesII/Users-List.git
+```
+Entre na pasta do projeto:
+```bash
+  cd UserList
+```
+Instale as dependências:
+```bash
+  npm install
+```
+Execute o projeto:
+```bash
+  npm run dev
+```
+Depois, acesse o endereço mostrado pelo Vite no terminal.
+
+# Estrutura do projeto
+```text
+UserList-IFRN/
+├── src/
+│   ├── componentes/
+│   │   ├── User.jsx
+│   │   └── UserCard.css
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── package.json
+└── README.md
+```
+# Objetivo
+
+Este projeto foi desenvolvido como uma prática de React, principalmente para aprender:
+
+- Componentização
+- Props
+- useState
+- useEffect
+- Consumo de APIs
+- fetch
+- Renderização de listas com .map()
+- CSS responsivo
+- Organização de componentes
+
+# Autor
+
+Desenvolvido por Murilo Alves de Lima como projeto de aprendizado em React, no curso de Informática do IFRN.
+
+- GitHub: [@MuriloAlvesII](https://github.com/MuriloAlvesII)
+- Projeto: [UserList IFRN](https://github.com/MuriloAlvesII/Users-List.git)
