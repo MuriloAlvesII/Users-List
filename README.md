@@ -1,3 +1,6 @@
+# Foto da aplicação funcionando
+<img width="1917" height="1078" alt="Captura de tela 2026-08-25 233424" src="https://github.com/user-attachments/assets/1d0b7d86-993e-4fec-a7e9-b5c05b6b429c" />
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
