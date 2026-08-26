@@ -1,0 +1,68 @@
+.Card {
+    width: 430px;
+    padding: 20px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+
+/* PARTE DE CIMA */
+
+.ImgCard {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.foto {
+    width: 80px;
+    height: 80px;
+
+    border: 1px solid #333;
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+
+.BasicInf h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+
+.BasicInf p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+
+/* LINHA */
+
+.Card hr {
+    margin: 10px 0;
+    border: none;
+    border-top: 1px dashed #555;
+}
+
+
+/* INFORMAÇÕES */
+
+.Inf {
+    display: flex;
+    align-items: center;
+}
+
+.Inf h2 {
+    width: 70px;
+    margin: 3px 0;
+    font-size: 14px;
+}
+
+.Inf p {
+    margin: 3px 0;
+    font-size: 14px;
+}

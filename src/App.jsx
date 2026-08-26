@@ -6,7 +6,7 @@ function App() {
     const[BD, setBD] = useState([]);
 
     useEffect(()=>{//0
-        fetch("https://dummyjson.com/users?limit=10")//1
+        fetch("https://dummyjson.com/users?limit=20")//1
         .then((resposta)=>resposta.json())//2
         .then((dados)=>setBD(dados.users))//3
     },[]);
@@ -17,7 +17,7 @@ function App() {
 
     return(
         <div className='box'>
-            <h1>UserIFRN</h1>
+            <h1>UserList IFRN</h1>
 
             <p className='contador'>{BD.length} usuarios</p>
 
