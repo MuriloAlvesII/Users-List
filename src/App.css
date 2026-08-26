@@ -1,11 +1,20 @@
+.box {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.contador {
+    text-align: center;
+}
+
 .caixas {
-    display: flex;
-    flex-wrap: wrap;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(430px, 430px));
     justify-content: center;
     gap: 20px;
-
-    max-width: 1400px;
-    margin: 0 auto;
     padding: 20px;
     box-sizing: border-box;
 }
