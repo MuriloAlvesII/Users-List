@@ -49,7 +49,7 @@ Clone o repositório:
 ```
 Entre na pasta do projeto:
 ```bash
-  cd UserList
+  cd User-List
 ```
 Instale as dependências:
 ```bash
